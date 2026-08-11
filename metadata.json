@@ -1,0 +1,6 @@
+{
+  "name": "Sagacitas Player",
+  "description": "Headless LMS Player e SDK com autenticação Supabase RLS, motor de DNT e visualização de trilha de aprendizagem.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
